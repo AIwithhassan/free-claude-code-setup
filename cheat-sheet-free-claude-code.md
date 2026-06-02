@@ -53,10 +53,14 @@ code $env:USERPROFILE\.claude\settings.json
 {
   "env": {
     "ANTHROPIC_BASE_URL": "https://opencode.ai/zen",
-    "ANTHROPIC_MODEL": "minimax-m2.5-free",
+    "ANTHROPIC_MODEL": "minimax-m3-free",
     "ANTHROPIC_API_KEY": "opencode-api-key",
     "ENABLE_TOOL_SEARCH": "true"
-  }
+  },
+  "effortLevel": "high",
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "model": "minimax-m3-free"
 }
 ```
 
@@ -92,11 +96,16 @@ code ~/.claude/settings.json
 {
   "env": {
     "ANTHROPIC_BASE_URL": "https://opencode.ai/zen",
-    "ANTHROPIC_MODEL": "minimax-m2.5-free",
+    "ANTHROPIC_MODEL": "minimax-m3-free",
     "ANTHROPIC_API_KEY": "opencode-api-key",
     "ENABLE_TOOL_SEARCH": "true"
-  }
+  },
+  "effortLevel": "high",
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "model": "minimax-m3-free"
 }
+
 ```
 
 ---
@@ -139,11 +148,16 @@ code ~/.claude/settings.json
 {
   "env": {
     "ANTHROPIC_BASE_URL": "https://opencode.ai/zen",
-    "ANTHROPIC_MODEL": "minimax-m2.5-free",
+    "ANTHROPIC_MODEL": "minimax-m3-free",
     "ANTHROPIC_API_KEY": "opencode-api-key",
     "ENABLE_TOOL_SEARCH": "true"
-  }
+  },
+  "effortLevel": "high",
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "model": "minimax-m3-free"
 }
+
 ```
 
 ---
@@ -153,7 +167,7 @@ code ~/.claude/settings.json
 | Variable | Value | Description |
 |----------|-------|-------------|
 | `ANTHROPIC_BASE_URL` | `https://opencode.ai/zen` | OpenCode API endpoint |
-| `ANTHROPIC_MODEL` | `minimax-m2.5-free` | Model to use |
+| `ANTHROPIC_MODEL` | `minimax-m3-free` | Model to use |
 | `ANTHROPIC_API_KEY` | `opencode-api-key` | Your OpenCode API key |
 | `ENABLE_TOOL_SEARCH` | `true` | Enable tool search feature |
 
